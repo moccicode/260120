@@ -1,0 +1,5 @@
+{
+  "name": "Lovely Number Guessing Game",
+  "description": "A charming and interactive 1-100 number guessing game with a global leaderboard powered by Supabase. Track your attempts and time to become the top challenger!",
+  "requestFramePermissions": []
+}
